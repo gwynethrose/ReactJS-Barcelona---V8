@@ -12,3 +12,6 @@ A collection of articles and links related to my talk at the ReactJS Barcelona m
 - https://v8.dev/blog
 - https://www.thenodebook.com/node-arch/v8-engine-intro
 - https://v8.dev/blog/maglev
+
+The demo tool where you can try out V8 in-browser
+- https://compiler-explorer.com
